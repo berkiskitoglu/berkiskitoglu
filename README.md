@@ -1,36 +1,43 @@
-## Hi there 👋
+# Halit Berk İskitoğlu
 
-Hi 👋, I'm Halit Berk İskitoğlu.
-A passionate Software developer from Turkey
+**Computer Engineer · MSc Student in Computer Engineering at Ahi Evran University**
 
+I build web applications with **.NET** and study **machine learning**.
 
-🌱 I’m currently learning Asp.net Core & Microservices
+- 🎓 MSc student in Computer Engineering, Ahi Evran University
+- 🏅 Graduate of the M&Y Yazılım Eğitim Akademi Full Stack .NET Core Bootcamp
+- 🔭 Focus: ASP.NET Core, microservices and machine learning
 
+## 💻 Tech Stack
 
-📫 How to reach me iskitoglu.halitberk@gmail.com
+**Backend**  
+[![Backend](https://skillicons.dev/icons?i=cs,dotnet,nodejs)](https://skillicons.dev)
 
+**Frontend**  
+[![Frontend](https://skillicons.dev/icons?i=html,css,sass,tailwind,js,react,angular)](https://skillicons.dev)
 
-## 📱Connect with me:
+**Data & Messaging**  
+[![Data](https://skillicons.dev/icons?i=mongodb,mysql,redis,rabbitmq)](https://skillicons.dev)
 
-<div style="display: flex; gap: 10px;">
-  <a href="https://www.linkedin.com/in/halitberkiskitoglu/" target="_blank">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="50" alt="LinkedIn">
-  </a>
-  <a href="https://www.facebook.com/sizinprofiliniz" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" width="50" alt="Facebook">
-  </a>
-  <a href="https://www.instagram.com/berk.halit" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/Instagram_logo_2022.svg" width="50" alt="Instagram">
-  </a>
-</div>
+**Machine Learning**  
+[![ML](https://skillicons.dev/icons?i=py,sklearn)](https://skillicons.dev)  
+pandas · NumPy · Matplotlib · seaborn · scikit-learn
 
+**Tools**  
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,visualstudio)](https://skillicons.dev)
 
+## 📂 Project Collections
 
-## 💻 Language & Tools
+| Collection | Content |
+|---|---|
+| [M&Y Bootcamp](https://github.com/stars/berkiskitoglu/lists/m-y-bootcamp) | Full Stack .NET Core bootcamp projects |
+| [Murat Yücedağ](https://github.com/stars/berkiskitoglu/lists/murat-y%C3%BCceda%C4%9F) | ASP.NET projects |
+| [Fatih Çakıroğlu](https://github.com/stars/berkiskitoglu/lists/fatih-%C3%A7ak%C4%B1ro%C4%9Flu) | .NET course projects |
+| [Atıl Samancıoğlu](https://github.com/stars/berkiskitoglu/lists/at%C4%B1l-samanc%C4%B1o%C4%9Flu) | Machine learning course |
+| [React](https://github.com/stars/berkiskitoglu/lists/react) | React course projects |
+| [Web Tasarım](https://github.com/stars/berkiskitoglu/lists/web-tasar%C4%B1m) | HTML, CSS and Tailwind UI designs |
 
+## 📫 Contact
 
-[![My Skills](https://skillicons.dev/icons?i=cs,dotnet,html,css,angular,js,nodejs,docker,mysql,postman)](https://skillicons.dev)
-
-
-
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/halitberkiskitoglu/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iskitoglu.halitberk@gmail.com)
