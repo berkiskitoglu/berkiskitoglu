@@ -2,11 +2,11 @@
 
 **Computer Engineer · MSc Student in Computer Engineering at Ahi Evran University**
 
-I build web applications with **.NET** and study **machine learning**.
+I build web applications with **.NET** and am developing my skills in **machine learning**.
 
 - 🎓 MSc student in Computer Engineering, Ahi Evran University
 - 🏅 Graduate of the M&Y Yazılım Eğitim Akademi Full Stack .NET Core Bootcamp
-- 🔭 Focus: ASP.NET Core, microservices and machine learning
+- 🔭 Focus: ASP.NET Core and microservices; currently learning machine learning
 
 ## 💻 Tech Stack
 
