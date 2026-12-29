@@ -14,7 +14,7 @@ I build web applications with **.NET** and study **machine learning**.
 [![Backend](https://skillicons.dev/icons?i=cs,dotnet,nodejs)](https://skillicons.dev)
 
 **Frontend**  
-[![Frontend](https://skillicons.dev/icons?i=html,css,sass,tailwind,js,react,angular)](https://skillicons.dev)
+[![Frontend](https://skillicons.dev/icons?i=html,css,sass,tailwind,js,react)](https://skillicons.dev)
 
 **Data & Messaging**  
 [![Data](https://skillicons.dev/icons?i=mongodb,mysql,redis,rabbitmq)](https://skillicons.dev)
