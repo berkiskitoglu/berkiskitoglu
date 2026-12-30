@@ -11,7 +11,7 @@ I build web applications with **.NET** and am developing my skills in **machine 
 ## 💻 Tech Stack
 
 **Backend**  
-[![Backend](https://skillicons.dev/icons?i=cs,dotnet,nodejs)](https://skillicons.dev)
+[![Backend](https://skillicons.dev/icons?i=cs,dotnet)](https://skillicons.dev)
 
 **Frontend**  
 [![Frontend](https://skillicons.dev/icons?i=html,css,sass,tailwind,js,react)](https://skillicons.dev)
